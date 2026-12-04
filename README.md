@@ -44,7 +44,7 @@ communication system in SystemVerilog.
 - Stop bit generation
 - Busy/Ready status signal (`tx_status`)
 
-# Uart Receiver
+# Uart Receiver:
 
 **FSM States:**  
 
